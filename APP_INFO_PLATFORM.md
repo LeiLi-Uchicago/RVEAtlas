@@ -2,6 +2,9 @@
 
 Use this file for updates that apply to the unified RVEAtlas platform across all pathogens.
 
+### 2026-12-9
+- Update data for Influenza, RSV and CHIKV
+
 ### 2026-07-20
 - Separate H1N1pdm09 and H1N1seasonal
 - Improvement of UI.
