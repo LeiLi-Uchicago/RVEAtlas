@@ -251,17 +251,19 @@ svg {
 .hero {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(420px, 1.08fr);
-  min-height: clamp(620px, 84vh, 820px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
   overflow: hidden;
+  background: var(--white);
   border-bottom: 1px solid var(--line);
 }
 
 .hero-copy {
-  position: relative;
-  z-index: 2;
-  max-width: 770px;
-  padding: clamp(50px, 7vw, 88px) 0 46px clamp(24px, 5vw, 76px);
+  min-width: 0;
+  max-width: 720px;
+  padding: clamp(48px, 6vw, 88px) 0 clamp(40px, 5vw, 64px) clamp(20px, 5vw, 76px);
+  overflow-wrap: break-word;
 }
 
 .hero h1 {
@@ -282,7 +284,8 @@ svg {
 }
 
 .hero-affiliation {
-  max-width: 610px;
+  display: flex;
+  max-width: 640px;
   gap: 14px;
   margin-top: 24px;
   padding: 12px 14px;
@@ -314,11 +317,11 @@ svg {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px 12px;
 }
 
 .hero-action-label {
-  min-width: 82px;
+  flex: 0 0 100%;
   color: var(--ink);
   font-size: 15px;
   font-weight: 850;
@@ -398,7 +401,7 @@ svg {
 }
 
 .source-note {
-  max-width: 610px;
+  max-width: 640px;
   margin-top: 26px;
   padding: 15px 18px;
   border: 1px solid var(--line);
@@ -421,25 +424,17 @@ svg {
 }
 
 .hero-visual {
-  position: relative;
-  min-height: 620px;
-}
-
-.hero-visual::before {
-  position: absolute;
-  inset: 0 auto 0 -18%;
-  z-index: 1;
-  width: 44%;
-  content: "";
-  background: linear-gradient(90deg, var(--paper) 0%, rgba(251, 252, 253, 0.76) 44%, rgba(251, 252, 253, 0) 100%);
+  align-self: stretch;
+  min-width: 0;
 }
 
 .hero-visual img {
+  display: block;
   width: 100%;
   height: 100%;
-  min-height: 620px;
+  min-height: 520px;
   object-fit: cover;
-  object-position: center right;
+  object-position: 72% center;
 }
 
 .local-notice-section {
@@ -1361,25 +1356,21 @@ svg {
     grid-template-columns: 1fr;
   }
 
+  .hero {
+    gap: 0;
+  }
+
   .hero-copy {
-    max-width: none;
+    max-width: 760px;
     padding-right: clamp(20px, 5vw, 76px);
-  }
-
-  .hero-visual {
-    min-height: 360px;
-    margin-top: -46px;
-  }
-
-  .hero-visual::before {
-    inset: -2px 0 auto 0;
-    width: 100%;
-    height: 38%;
-    background: linear-gradient(180deg, var(--paper), rgba(251, 252, 253, 0));
+    padding-bottom: 8px;
   }
 
   .hero-visual img {
-    min-height: 360px;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 8;
+    object-position: 80% center;
   }
 
   .local-notice {
@@ -1454,11 +1445,19 @@ svg {
 
   .hero-action-row {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .hero-action-label {
-    min-width: 0;
+    grid-column: 1 / -1;
+  }
+
+  .hero-action-row .button:only-of-type {
+    grid-column: 1 / -1;
+  }
+
+  .hero p {
+    font-size: 17px;
   }
 
   .hero-affiliation {
