@@ -20,9 +20,9 @@
       content="One unified interactive Shiny app, with an amino-acid analysis pipeline, for exploring COVID, RSV, human influenza, and Nextclade3-supported pathogens."
     >
     <meta property="og:url" content="https://leili-uchicago.github.io/RVEAtlas/">
-    <meta property="og:image" content="https://leili-uchicago.github.io/RVEAtlas/assets/respiratory-virus-evolution-hero.png">
-    <meta property="og:image:width" content="1672">
-    <meta property="og:image:height" content="941">
+    <meta property="og:image" content="https://leili-uchicago.github.io/RVEAtlas/assets/respiratory-virus-evolution-hero-social.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
     <meta property="og:image:alt" content="Respiratory Virus Evolution Atlas — amino-acid variation across viral clades">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Respiratory Virus Evolution Atlas">
@@ -30,7 +30,7 @@
       name="twitter:description"
       content="One unified interactive Shiny app, with an amino-acid analysis pipeline, for exploring COVID, RSV, human influenza, and Nextclade3-supported pathogens."
     >
-    <meta name="twitter:image" content="https://leili-uchicago.github.io/RVEAtlas/assets/respiratory-virus-evolution-hero.png">
+    <meta name="twitter:image" content="https://leili-uchicago.github.io/RVEAtlas/assets/respiratory-virus-evolution-hero-social.jpg">
 
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="styles.css">
@@ -114,7 +114,7 @@
 
         </div>
         <div class="hero-visual" aria-hidden="true">
-          <img src="assets/respiratory-virus-evolution-hero.png" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
+          <img src="assets/respiratory-virus-evolution-hero.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
         </div>
       </section>
 
@@ -151,10 +151,10 @@
               <dd>Total installation size</dd>
               <span>About 2 GB is research data</span>
               <ul class="local-dataset-sizes" aria-label="Dataset sizes: installed, and zipped download">
-                <li><strong>CHIKV</strong><span>37 MB (7.2 MB)</span></span></li>
-                <li><strong>RSV</strong><span>110 MB (22 MB)</span></span></li>
-                <li><strong>FLU</strong><span>947 MB (206 MB)</span></span></li>
-                <li><strong>COVID</strong><span>942 MB (312 MB)</span></span></li>
+                <li><strong>CHIKV</strong><span>37 MB (7.2 MB)</span></li>
+                <li><strong>RSV</strong><span>110 MB (22 MB)</span></li>
+                <li><strong>FLU</strong><span>947 MB (206 MB)</span></li>
+                <li><strong>COVID</strong><span>942 MB (312 MB)</span></li>
               </ul>
             </div>
             <div>
@@ -180,7 +180,7 @@
           <div class="explorer-group">
             <div class="group-heading">
               <h3>One Dedicated App, Pathogen-Specific Configurations</h3>
-              <p>Explore RSV, SARS-CoV-2, and human/avian influenza datasets in one dedicated app.</p>
+              <p>Explore RSV, SARS-CoV-2, and human influenza datasets in one dedicated app.</p>
             </div>
             <div class="card-grid pathogen-grid">
               <article class="feature-card accent-teal">
@@ -338,7 +338,7 @@
                   </svg>
                 </div>
                 <h3>CHIKV</h3>
-                <p>Universal Exploreriation for NextAA outputs from any Nextstrain dataset supported by Nextclade3. Current data: Chikungunya virus.</p>
+                <p>Universal exploration for NextAA outputs from any Nextstrain dataset supported by Nextclade3. Current data: Chikungunya virus.</p>
                 <p class="data-source">Data source: <a href="https://nextstrain.org/chikv/global" target="_blank" rel="noopener noreferrer">Nextstrain</a></p>
                 <dl class="explorer-stats" aria-label="CHIKV dataset summary">
                   <div>
@@ -359,7 +359,7 @@
                   <li>Works across Nextclade3-supported pathogens</li>
                   <li>Designed for Nextstrain-available datasets</li>
                 </ul>
-                <div class="card-actions" aria-label="AAExplorer launch options">
+                <div class="card-actions" aria-label="CHIKV launch options">
                   <a class="icon-link" href="https://leilistjude.shinyapps.io/RVEAtlas/?pathogen=CHIKV" target="_blank" rel="noopener noreferrer">
                     <img class="action-link-icon" src="assets/public-user-icon.svg" alt="" aria-hidden="true">
                     <span>Public user</span>
@@ -466,10 +466,40 @@
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="footer-institution" aria-label="St. Jude Children's Research Hospital">
-        <img src="assets/StJude.jpeg" alt="" width="24" height="24" loading="lazy" decoding="async">
-        <p>An open research resource from St. Jude Children's Research Hospital.</p>
+    <footer class="site-footer" aria-labelledby="footer-title">
+      <h2 class="visually-hidden" id="footer-title">Site footer</h2>
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <p class="footer-brand">Respiratory Virus Evolution Atlas</p>
+          <div class="footer-institution">
+            <img src="assets/StJude.jpeg" alt="" width="24" height="24" loading="lazy" decoding="async">
+            <p>An open research resource from St. Jude Children's Research Hospital.</p>
+          </div>
+          <p class="footer-note">Developed by the Center for Applied Bioinformatics.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Apps">
+          <h3>Open the app</h3>
+          <ul class="footer-links">
+            <li><a href="https://leilistjude.shinyapps.io/RVEAtlas/" target="_blank" rel="noopener noreferrer">Public app (shinyapps.io)</a></li>
+            <li><a href="https://ibex.stjude.org/RVEAtlas/" target="_blank" rel="noopener noreferrer">St. Jude internal app</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Source code">
+          <h3>Source code</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/LeiLi-Uchicago/RVEAtlas" target="_blank" rel="noopener noreferrer">RVEAtlas</a> <span>Shiny app</span></li>
+            <li><a href="https://github.com/LeiLi-Uchicago/NextAA" target="_blank" rel="noopener noreferrer">NextAA</a> <span>Nextflow pipeline</span></li>
+            <li><a href="https://github.com/LeiLi-Uchicago/RVEAtlas_Skill" target="_blank" rel="noopener noreferrer">RVEAtlas_Skill</a> <span>AI agent skill</span></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>Code released under the MIT License. Sequence data remain subject to Nextstrain and GISAID terms of use.</p>
+        <p>Questions or bugs: <a href="https://github.com/LeiLi-Uchicago/RVEAtlas/issues" target="_blank" rel="noopener noreferrer">open a GitHub issue</a></p>
       </div>
     </footer>
   </body>
