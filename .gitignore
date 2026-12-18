@@ -2,3 +2,6 @@
 .worktrees/
 /tests
 /.Rproj.user
+.DS_Store
+.Rhistory
+docs/.DS_Store
